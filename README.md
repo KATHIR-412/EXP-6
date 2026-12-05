@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** KATHIR.T | | **Reg. No.:** 26011621 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** 04/12/26 | | **Batch / Section:** B.TECH ,AIML | |
 
 ---
 
@@ -70,14 +70,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## OBSERVATION TABLE
 
 
-### A. Positive displacement of core
-
-<img width="1598" height="930" alt="WhatsApp Image 2026-12-04 at 11 09 45 PM" src="https://github.com/user-attachments/assets/b85a6730-a246-49d5-bab6-f93a03a62927" />
+<img width="1600" height="769" alt="WhatsApp Image 2026-12-05 at 8 54 40 PM" src="https://github.com/user-attachments/assets/49a123b9-2bd1-4262-8472-89381ded1399" />
 
 
-### B. Negative displacement of core
-
-<img width="1601" height="1114" alt="image" src="https://github.com/user-attachments/assets/c234e1dd-34db-470c-b679-a34762d28334" />
 
 ## FORMULA
 
@@ -88,11 +83,13 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
+<img width="1122" height="826" alt="WhatsApp Image 2026-12-05 at 8 53 18 PM" src="https://github.com/user-attachments/assets/10b8f396-6ae1-4643-b38b-2aa7ba35840d" />
+<img width="1598" height="1308" alt="WhatsApp Image 2026-12-05 at 8 53 39 PM" src="https://github.com/user-attachments/assets/e1a234a4-badc-45d0-b520-a2bc4423d4bb" />
 
 
 **Figure 4:** LVDT characteristics
 
 ## RESULT
-<img width="787" height="1131" alt="WhatsApp Image 2026-12-04 at 11 18 20 PM" src="https://github.com/user-attachments/assets/674a4481-38d5-41a7-9219-4328bd88d694" />
+
 
 Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
